@@ -12,7 +12,7 @@ mockito-core = { group = "org.mockito", name = "mockito-core", version.ref = "mo
 mockito-junit = { group = "org.mockito", name = "mockito-junit-jupiter", version.ref = "mockito" }
 
 [plugins]
-release = { id = "com.bakdata.release", version = "2.2.1" }
-sonar = { id = "com.bakdata.sonar", version = "2.2.1" }
-sonatype = { id = "com.bakdata.sonatype", version = "2.2.1" }
+release = { id = "com.bakdata.release", version = "2.2.2" }
+sonar = { id = "com.bakdata.sonar", version = "2.2.2" }
+sonatype = { id = "com.bakdata.sonatype", version = "2.2.2" }
 lombok = { id = "io.freefair.lombok", version = "9.8.3" }
